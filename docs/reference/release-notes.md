@@ -117,6 +117,9 @@ This topic summarizes the features available in each AgentKernelArena release. F
   `shm_open: Permission denied`, and Python `multiprocessing` queues and
   PyTorch DataLoader workers raised `PermissionError`. The rest of `/dev` stays
   closed apart from the terminal, null/random and GPU device nodes.
+- Several runs can share one Slurm allocation, each on its own GPUs
+  (`AKA_SLURM_GPUS`, `AKA_CONTAINER_HOME`, `AKA_CACHE_SUFFIX`). See
+  [Run on Slurm/Spur GPU nodes](../how-to/slurm-run.md).
 - The amortized timing's consistency bound measures the single-call reference
   on the timed draws a second time before it fails a case, and the lower of the
   two references decides (`single_call_timed_draws_first_ms` and
